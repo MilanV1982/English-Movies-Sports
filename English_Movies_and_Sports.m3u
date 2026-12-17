@@ -36,6 +36,9 @@ https://webtvstream.bhtelecom.ba/filmbox_premium.m3u8
 #EXTINF:-1 tvg-id="FreeTVMovies10Stars.il" tvg-name="FreeTV Movies 10 Stars" group-title="Movies" tvg-language="eng;heb" tvg-quality="576i",FreeTV Movies 10 Stars
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_10/live.livx/playlist.m3u8
 
+#EXTINF:-1 tvg-id="HBOAsia.vn" tvg-name="HBO Asia" group-title="Movies",HBO Asia
+http://antm.dynu.net:14285/rtp/232.84.1.19:8088
+
 #EXTINF:-1 tvg-id="MadeInHollywood.us" tvg-name="Made In Hollywood" group-title="Movies" tvg-language="eng" tvg-quality="720p",Made In Hollywood
 https://connection3-ent-nz.samsung.wurl.tv/playlist.m3u8
 
@@ -55,7 +58,7 @@ https://jmp2.uk/plu-62ea3f8a38acc80007072d26.m3u8
 http://85.237.89.159:3342/ar-s/STAR-Action-HD/index.m3u8
 
 #EXTINF:-1 tvg-id="TCM.us" tvg-name="TCM" group-title="Classic;Movies" tvg-language="eng" tvg-quality="720p",TCM
-https://turnerlive.warnermediacdn.com/hls/live/2023186/tcmeast/noslate/VIDEO_1_5128000.m3u8
+http://edge01.cdn.omxx.net/live/ar/ae/osn/osn_tcm/index.m3u8
 
 #EXTINF:-1 tvg-id="WarnerTV.ro" tvg-name="Warner TV" group-title="Movies" tvg-language="eng;ron" tvg-quality="576i",Warner TV
 http://91.235.165.117:8001/play/a08h/index.m3u8
